@@ -90,7 +90,7 @@
 | 프로젝트 | 설명 | 기술 |
 | --- | --- | --- |
 | [전력 피크 제어](https://github.com/sinheechan/power-edge) | 실시간 전력 수집 · 피크 예측 · ESS 자동 제어 | MQTT · PostgreSQL · Docker |
-| [설비 RUL 예측](https://github.com/sinheechan/rul-pipeline) <sub>진행 중</sub> | 센서 이상탐지 · 잔여수명 예측 자동화 | Airflow · PostgreSQL |
+| [설비 RUL 예측](https://github.com/sinheechan/rul-pipeline) | 센서 이상탐지 · 잔여수명 예측 자동화 | Airflow · PostgreSQL |
 | [주가 예측 MLOps](https://github.com/sinheechan/Project_MLops) | 주식 데이터 수집·적재 · 예측 웹 배포 | Flask · PostgreSQL |
 
 ### 📌 Computer Vision
