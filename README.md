@@ -122,7 +122,7 @@
 
 <br/>
 
-<details>
+<details open>
 <summary><b>학습·실습 레포지토리 펼치기</b></summary>
 
 <br/>
